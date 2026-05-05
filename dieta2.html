@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Plano Alimentar</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Barra Lateral de Chat -->
+        <aside class="chat-sidebar">
+            <div class="chat-header">
+                <img src="logo_80s.png" class="logo-sidebar" alt="Logo">
+                <div class="header-text">
+                    <span class="status-dot"></span>
+                    <p class="title">Assistente Nutricional</p>
+                    <p class="subtitle">Online agora</p>
+                </div>
+            </div>
+            
+            <div id="chat-messages" class="chat-messages">
+                <div class="msg bot">É isso aí! Sem pressa, mas com foco. Em que posso ajudar hoje?</div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Digite aqui...." aria-label="Mensagem para o assistente">
+            </div>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <h1>Painel de Progresso</h1>
+            
+            <div class="chart-container">
+                <canvas id="meuGraficoPeso"></canvas>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h3>Último Registro</h3>
+                    <p id="ultimo-peso-display">-- kg</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="progresso.js"></script>
+</body>
+</html>
